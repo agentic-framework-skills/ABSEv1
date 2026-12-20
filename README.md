@@ -21,6 +21,25 @@ The skill is a self-contained system prompt in [`ABSEv1/SKILL.md`](ABSEv1/SKILL.
 
 ---
 
+## Architecture diagram
+
+```text
+ WHAT <concept on declared infra + tier>
+        │
+        ▼   (verify: infrastructure + tier MUST be declared before lock)
+ ┌──────────────────────────────────────────────────────────────┐
+ │ STAGE-100…700  AESE methodology, infrastructure-agnostic     │
+ │  need → 5W2H → vision → architecture → hypotheses → simulate │
+ └──────────────────────────────────────────────────────────────┘
+        │
+        ▼
+ Complete blueprint for the declared infrastructure (+ IaC)
+        │
+   STAGE-999: SUCCESS_DELIVERY   /   BURNOUT-000: TIER_CONSTRAINT_VIOLATION
+```
+
+---
+
 ## Requirements
 
 - An agent that can load a system prompt (or the `skills` CLI).
